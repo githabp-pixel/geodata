@@ -1,0 +1,17 @@
+{
+  "built": 1798316666,
+  "bytes": 1558593,
+  "sha256": "3b04d70a2638da8de5505f8c49533270d71f16442c453770e8da894c375bff26",
+  "source_sha256": "5bc22b8c6259c5ef320bf4db95b9980c8f1a108a41a7ac247428d85f78f7255e",
+  "categories": {
+    "ru-blocked": 72946,
+    "youtube": 179,
+    "meta": 557,
+    "telegram": 21,
+    "discord": 28,
+    "category-ai-!cn": 254,
+    "ru-available-only-inside": 434,
+    "narrow-proxy": 878,
+    "narrow-direct": 1
+  }
+}
